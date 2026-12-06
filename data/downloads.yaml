@@ -125,6 +125,18 @@
     - name: piece-pmds
       github: autch/piece-pmds
       description: P/ECE 用の自作曲データ集。mucc でコンパイルし、auPiECE.kpi または実機で再生
+- name: s98
+  title: S98・レトロ PC サウンド
+  items:
+    - name: s98play-plus
+      github: autch/s98play-plus
+      description: S98 ファイルを PC-98 実機で再生（XMS 対応）
+    - name: vgm2s98
+      github: autch/vgm2s98
+      description: VGM ファイルを S98 V3 形式へ変換（OPN(A)・PSG のみ）
+    - name: s98ml
+      github: autch/s98ml
+      description: S98 サウンドダンプ形式を記述する言語とそのコンパイラ・デコンパイラ
 - name: kpi-old
   title: "[KbMedia Player](https://kobarin.sakura.ne.jp/) 用プラグイン（古い）"
   items:
@@ -156,18 +168,6 @@
       download: ./files/androcast-r15.zip
       github: autch/androcast
       description: <s>クロスプラットフォームな <a href="http://www.android.com/">Android</a> 用スクリーンモニタ</s> → 現在の Android では使えません
-- name: s98
-  title: S98・レトロ PC サウンド
-  items:
-    - name: s98play-plus
-      github: autch/s98play-plus
-      description: S98 ファイルを PC-98 実機で再生（XMS 対応）
-    - name: vgm2s98
-      github: autch/vgm2s98
-      description: VGM ファイルを S98 V3 形式へ変換（OPN(A)・PSG のみ）
-    - name: s98ml
-      github: autch/s98ml
-      description: S98 サウンドダンプ形式を記述する言語とそのコンパイラ・デコンパイラ
 - name: vrchat
   title: VRChat 関連
   items:
