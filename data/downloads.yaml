@@ -22,7 +22,7 @@
     - name: kpiadx.kpi
       download: https://github.com/autch/kpiadx.kpi/releases
       github: autch/kpiadx.kpi
-      description: CRI ADX フォーマットの音声・音楽を再生
+      description: CRI ADX / AAX フォーマットの音声・音楽を再生
     - name: auPiECE.kpi
       download: https://github.com/autch/auPiECE.kpi/releases
       github: autch/auPiECE.kpi
@@ -68,17 +68,25 @@
       github: autch/fpkplay
       description: fpk 書庫に収めた muslib 曲ファイルを実機で再生
 - name: piece-windows
-  title: "[P/ECE](https://aquaplus.jp/piece/) 用アプリケーション（ホストPC用）"
+  title: "[P/ECE](https://aquaplus.jp/piece/) 用転送・ファイル操作ツール（ホストPC用）"
   items:
+    - name: pfiedit
+      download: https://github.com/autch/pfiedit/releases
+      github: autch/pfiedit
+      description: グラフィカルなP/ECE実機・エミュ用ファイル転送ツール。実機からの吸出し・PFIの新規作成・システムアップデートにも対応
     - name: PFXA
       download: ./files/PFXA_20050408.zip
       description: グラフィカルな P/ECE 用ファイル転送ソフト
-    - name: par
-      download: ./files/par_20050321.zip
-      description: P/ECE の fpk 書庫ファイルを作成・展開．P/ECE 用展開ライブラリ libfpk もバンドル
+    - name: pieceif-libusb
+      download: https://github.com/autch/pieceif-libusb/releases
+      github: autch/pieceif-libusb
+      description: pieceif.dll の libusb への移植
     - name: pieceif.pas
       download: ./files/PieceIF.zip
       description: pieceif.dll を Delphi から使うためのユニット（Delphi ソース）
+    - name: par
+      download: ./files/par_20050321.zip
+      description: P/ECE の fpk 書庫ファイルを作成・展開．P/ECE 用展開ライブラリ libfpk もバンドル
     - name: funpack
       download: https://github.com/autch/funpack/releases
       github: autch/funpack
@@ -98,19 +106,22 @@
     - name: P/EMU/SDL
       github: autch/piemu
       description: SDL による P/ECE エミュレータ
-    - name: pieceif-libusb
-      download: https://github.com/autch/pieceif-libusb/releases
-      github: autch/pieceif-libusb
-      description: pieceif.dll の libusb への移植
+- name: piece-music
+  title: "[P/ECE](https://aquaplus.jp/piece/) 用音楽ツール（ホストPC用）"
+  items:
+    - name: mucc-next
+      download: https://github.com/autch/mucc-next/releases
+      github: autch/mucc-next
+      description: P/ECE 標準音源ドライバ用の改良版コンパイラ
     - name: mucc
       github: autch/mucc
       description: P/ECE 標準音源 muslib の曲データコンパイラ（Un*x 対応版）
-    - name: mucc-next
-      github: autch/mucc-next
-      description: P/ECE 標準音源ドライバ用の改良版コンパイラ
+    - name: libmuslib
+      github: autch/libmuslib
+      description: P/ECE 標準音源ドライバ muslib を、ネイティブと WebAssembly の両方で使える C ライブラリに整理し直したもの。auPiECE.kpi と pceplayer.js が使用
     - name: pceplayer.js
       github: autch/pceplayer.js
-      description: JavaScript + Web Audio API による P/ECE 標準音源ドライバの実装
+      description: libmuslib の WebAssembly 版と Web Audio API で P/ECE の曲データをブラウザで再生（[pceplayer.tnok.jp](https://pceplayer.tnok.jp/)）
     - name: piece-pmds
       github: autch/piece-pmds
       description: P/ECE 用の自作曲データ集。mucc でコンパイルし、auPiECE.kpi または実機で再生
