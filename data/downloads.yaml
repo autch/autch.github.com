@@ -7,10 +7,10 @@
       description: Windows 10/11 x64 専用の高速軽量な画像ビューア
     - name: nokomo2
       github: autch/nokomo2
-      description: KbMedia Player の現仕様プラグインを使う C++ ライブラリと、そのプラグインで各種サウンドファイルを wav へデコードする CLI ツール（のこもDecoder の後継）
+      description: KbMedia Player 3.x のプラグインを使う C++ ライブラリと、それを使って各種サウンドファイルを wav へデコードする CLI ツール
     - name: mml2midfe
       github: autch/mml2midfe
-      description: MML2MID の Windows 用フロントエンド（WTL 使用）
+      description: MML2MID の Windows 用フロントエンド
       download: ./files/mml2midfe_20061211.zip
     - name: のこもDecoder
       download: ./files/NokomoDecode_1.0.0.79_binary.zip
@@ -54,6 +54,10 @@
 - name: piece-me
   title: "[P/ECE](https://aquaplus.jp/piece/) 用アプリケーション（実機用）"
   items:
+    - name: fpkplay
+      download: https://github.com/autch/fpkplay/releases
+      github: autch/fpkplay
+      description: fpk 書庫に収めた muslib 曲ファイルを実機で再生
     - name: 連射速度測定器
       download: ./files/rensha_20030514.zip
       description: 一発ネタゲーム
@@ -63,10 +67,6 @@
     - name: pcecircle
       download: ./files/pcecircle.zip
       description: P/ECE 標準 API で円・楕円を描画
-    - name: fpkplay
-      download: https://github.com/autch/fpkplay/releases
-      github: autch/fpkplay
-      description: fpk 書庫に収めた muslib 曲ファイルを実機で再生
 - name: piece-windows
   title: "[P/ECE](https://aquaplus.jp/piece/) 用転送・ファイル操作ツール（ホストPC用）"
   items:
@@ -74,35 +74,35 @@
       download: https://github.com/autch/pfiedit/releases
       github: autch/pfiedit
       description: グラフィカルなP/ECE実機・エミュ用ファイル転送ツール。実機からの吸出し・PFIの新規作成・システムアップデートにも対応
-    - name: PFXA
-      download: ./files/PFXA_20050408.zip
-      description: グラフィカルな P/ECE 用ファイル転送ソフト
     - name: pieceif-libusb
       download: https://github.com/autch/pieceif-libusb/releases
       github: autch/pieceif-libusb
       description: pieceif.dll の libusb への移植
+    - name: funpack
+      download: https://github.com/autch/funpack/releases
+      github: autch/funpack
+      description: おでかけマルチのアーカイブファイル（LZSS 圧縮）を作成・展開
+    - name: PFXA
+      download: ./files/PFXA_20050408.zip
+      description: グラフィカルな P/ECE 用ファイル転送ソフト
     - name: pieceif.pas
       download: ./files/PieceIF.zip
       description: pieceif.dll を Delphi から使うためのユニット（Delphi ソース）
     - name: par
       download: ./files/par_20050321.zip
       description: P/ECE の fpk 書庫ファイルを作成・展開．P/ECE 用展開ライブラリ libfpk もバンドル
-    - name: funpack
-      download: https://github.com/autch/funpack/releases
-      github: autch/funpack
-      description: おでかけマルチのアーカイブファイル（LZSS 圧縮）を作成・展開
 - name: piece-dev
   title: "[P/ECE](https://aquaplus.jp/piece/) 開発ツール・エミュレータ"
   items:
+    - name: piece-emu
+      github: autch/piece-emu
+      description: P/EMU/SDL ベースではない新規 P/ECE エミュレータ。<a href="https://www.retroarch.com/">libretro コア</a>同梱、SDL3 ベースのフルシステムエミュ、デバッガ・headless 対応
     - name: piece-toolchain-llvm
       github: autch/piece-toolchain-llvm
       description: Clang/LLVM ベースの P/ECE (EPSON S1C33209) 用 C/C++ ツールチェイン。ランタイムライブラリもソースからビルドし、純正 SDK 非依存
     - name: rust-toolchain-s1c33
       github: autch/rust-toolchain-s1c33
-      description: P/ECE（EPSON S1C33）向け Rust ツールチェイン
-    - name: piece-emu
-      github: autch/piece-emu
-      description: P/EMU/SDL の実質作り直し。元はコンパイラ開発向けの診断用エミュだったが、普通にフルシステムエミュレータとしてゲームも動作し、libretro コアも同梱
+      description: P/ECE (EPSON S1C33) 向け Rust ツールチェイン
     - name: P/EMU/SDL
       github: autch/piemu
       description: SDL による P/ECE エミュレータ
@@ -118,13 +118,13 @@
       description: P/ECE 標準音源 muslib の曲データコンパイラ（Un*x 対応版）
     - name: libmuslib
       github: autch/libmuslib
-      description: P/ECE 標準音源ドライバ muslib を、ネイティブと WebAssembly の両方で使える C ライブラリに整理し直したもの。auPiECE.kpi と pceplayer.js が使用
+      description: ポータブルな C ライブラリとして整理した P/ECE 標準音源ドライバ。ネイティブと WebAssembly に対応。auPiECE.kpi と pceplayer.js で使用
     - name: pceplayer.js
       github: autch/pceplayer.js
       description: libmuslib の WebAssembly 版と Web Audio API で P/ECE の曲データをブラウザで再生（[pceplayer.tnok.jp](https://pceplayer.tnok.jp/)）
     - name: piece-pmds
       github: autch/piece-pmds
-      description: P/ECE 用の自作曲データ集。mucc でコンパイルし、auPiECE.kpi または実機で再生
+      description: P/ECE 用の自作曲データ集
 - name: s98
   title: S98・レトロ PC サウンド
   items:
