@@ -253,6 +253,23 @@ a:hover {
   font-size: 0.875rem;
 }
 
+/* 幅があれば 2 カラム。カードは縦積みにし、ボタンを下端に揃える */
+@media (min-width: 48rem) {
+  .card-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .card {
+    flex-direction: column;
+    flex-wrap: nowrap;
+    align-items: stretch;
+  }
+
+  .card-body {
+    flex: 1 1 auto;
+  }
+}
+
 @media (max-width: 40rem) {
   .profile {
     flex-direction: column;
